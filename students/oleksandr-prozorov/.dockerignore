@@ -1,0 +1,14 @@
+.git
+.github
+infra
+scripts
+node_modules
+.env
+.env.*
+README.md
+*.pem
+*.key
+*.tfstate*
+*.tfvars
+coverage
+.DS_Store
